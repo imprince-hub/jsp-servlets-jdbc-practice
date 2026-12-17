@@ -12,7 +12,7 @@ I type every line myself. The instructor's code is only for comparing after I fi
 | JSTL jars | javax JSTL 1.2.1 | Jakarta Tags 3.0 (api 3.0.2 + impl 3.0.1) |
 | MySQL driver | Connector/J 5.1 / 8 | Connector/J 26.10.0 |
 | IDE | Eclipse | Eclipse IDE for Enterprise Java and Web Developers (latest) |
-| SQL client | MySQL Workbench | DBeaver |
+| SQL client | MySQL Workbench | MySQL Workbench |
 
 Why Tomcat 11 and what changes from the videos: see [JAKARTA-CHANGES.md](JAKARTA-CHANGES.md).
 
