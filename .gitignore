@@ -1,0 +1,15 @@
+# private notes
+LEARNING_LOG.md
+
+# jars, list them in README instead
+*.jar
+
+# Eclipse workspace and build output
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+build/
+bin/
+
+# Mac
+.DS_Store
