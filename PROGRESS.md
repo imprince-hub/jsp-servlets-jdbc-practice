@@ -3,7 +3,7 @@
 117 items, about 8.7 hours of video. (A) = article, no video.
 ⚠ = something differs on my setup. The rule number points to JAKARTA-CHANGES.md.
 
-Done up to lecture 74 (17 Dec 2026). Next: 75.
+Course complete (21 Dec 2026).
 
 ## S1 Course Introduction
 - [x] 1 Introduction
@@ -100,60 +100,60 @@ Done up to lecture 74 (17 Dec 2026). Next: 75.
 
 ## S11 JDBC Database App - Part 1 (project: web-student-tracker)
 - [x] 74 Project Overview and Demo
-- [ ] 75 Download JDBC Source Code ⚠ already in `reference/` (step 4)
-- [ ] 76 Installing the MySQL Database on MS Windows ⚠ skip (Windows)
-- [ ] 77 Installing the MySQL Database on Mac (A) ⚠ already installed, skip
-- [ ] 78 Setting up our Project Database with Sample Data ⚠ run scripts in DBeaver (SETUP.md step 9)
-- [ ] 79 Setup Tomcat Datasource for Connection Pooling ⚠ Rule 7 (fixed context.xml)
-- [ ] 80 HEADS UP - Changes for MySQL Database Server version 8 (A) ⚠ skip `ALTER USER`, Rule 7
-- [ ] 81 Test Tomcat Connection Pooling ⚠ `jakarta.annotation.Resource`, `javax.sql.DataSource`
-- [ ] 82 Resources: Tune and Configure Tomcat JDBC Connection Pool for Production Use (A) ⚠ DBCP2 names (maxTotal, maxWaitMillis)
-- [ ] 83 MVC Application Architecture
+- [x] 75 Download JDBC Source Code ⚠ already in `reference/` (step 4)
+- [x] 76 Installing the MySQL Database on MS Windows ⚠ skip (Windows)
+- [x] 77 Installing the MySQL Database on Mac (A) ⚠ already installed, skip
+- [x] 78 Setting up our Project Database with Sample Data ⚠ run scripts in DBeaver (SETUP.md step 9)
+- [x] 79 Setup Tomcat Datasource for Connection Pooling ⚠ Rule 7 (fixed context.xml)
+- [x] 80 HEADS UP - Changes for MySQL Database Server version 8 (A) ⚠ skip `ALTER USER`, Rule 7
+- [x] 81 Test Tomcat Connection Pooling ⚠ `jakarta.annotation.Resource`, `javax.sql.DataSource`
+- [x] 82 Resources: Tune and Configure Tomcat JDBC Connection Pool for Production Use (A) ⚠ DBCP2 names (maxTotal, maxWaitMillis)
+- [x] 83 MVC Application Architecture
 
 ## S12 JDBC Database App - Part 2
-- [ ] 84 List Students - Overview
-- [ ] 85 List Students - Creating the JDBC Code ⚠ no change (Rule 2)
-- [ ] 86 List Students - Building the Servlet ⚠ Rule 1
-- [ ] 87 List Students - Developing the JSP
-- [ ] 88 List Students - Making it Pretty with Cascading Style Sheets (CSS)
-- [ ] 89 List Students - Adding JSTL Functionality ⚠ Rules 3 and 4 (copy JSTL jars here too)
-- [ ] 90 List Students - Adding a Welcome File
+- [x] 84 List Students - Overview
+- [x] 85 List Students - Creating the JDBC Code ⚠ no change (Rule 2)
+- [x] 86 List Students - Building the Servlet ⚠ Rule 1
+- [x] 87 List Students - Developing the JSP
+- [x] 88 List Students - Making it Pretty with Cascading Style Sheets (CSS)
+- [x] 89 List Students - Adding JSTL Functionality ⚠ Rules 3 and 4 (copy JSTL jars here too)
+- [x] 90 List Students - Adding a Welcome File
 
 ## S13 JDBC Database App - Part 3
-- [ ] 91 Add Student - Overview
-- [ ] 92 Add Student - Setting up the Button
-- [ ] 93 Add Student - Constructing the HTML Form
-- [ ] 94 Add Student - Developing the Servlet
-- [ ] 95 Add Student - Creating the JDBC Code
+- [x] 91 Add Student - Overview
+- [x] 92 Add Student - Setting up the Button
+- [x] 93 Add Student - Constructing the HTML Form
+- [x] 94 Add Student - Developing the Servlet
+- [x] 95 Add Student - Creating the JDBC Code
 
 ## S14 JDBC Database App - Part 4
-- [ ] 96 Update Student - Overview
-- [ ] 97 Update Student - Creating the Update Link
-- [ ] 98 Update Student - Prepopulating the HTML Form - Part 1
-- [ ] 99 Update Student - Prepopulating the HTML Form - Part 2
-- [ ] 100 Update Student - Developing the Servlet
-- [ ] 101 Update Student - Creating the JDBC Code
+- [x] 96 Update Student - Overview
+- [x] 97 Update Student - Creating the Update Link
+- [x] 98 Update Student - Prepopulating the HTML Form - Part 1
+- [x] 99 Update Student - Prepopulating the HTML Form - Part 2
+- [x] 100 Update Student - Developing the Servlet
+- [x] 101 Update Student - Creating the JDBC Code
 
 ## S15 JDBC Database App - Part 5
-- [ ] 102 Delete Student - Overview
-- [ ] 103 Delete Student - Creating the Delete Link
-- [ ] 104 Delete Student - Developing the Servlet and JDBC Code
+- [x] 102 Delete Student - Overview
+- [x] 103 Delete Student - Creating the Delete Link
+- [x] 104 Delete Student - Developing the Servlet and JDBC Code
 
 ## S16 Summary
-- [ ] 105 JDBC Project Review
-- [ ] 106 Thank You and Please Leave a Rating for the course
+- [x] 105 JDBC Project Review
+- [x] 106 Thank You and Please Leave a Rating for the course
 
 ## S17 Appendix
-- [ ] 107 FAQ - Deploying To Tomcat using WAR files (A) ⚠ Tomcat 11 `webapps` folder
-- [ ] 108 FAQ: How to Import Eclipse Projects (A) ⚠ instructor's projects are javax; read only
-- [ ] 109 Resolve Issue: Clicking Refresh/Reload button results in adding same student (A)
-- [ ] 110 FAQ: How to use Bootstrap with JSP (A)
-- [ ] 111 How to Secure your Web Application - Security (A)
-- [ ] 112 FAQ: Sensitive Data in the URL? Maybe use POST instead?? (A)
-- [ ] 113 FAQ: How to use Maven with JSP-Servlet Projects (A) ⚠ jakarta Maven dependencies
-- [ ] 114 FAQ: How to use Maven with Student Tracker Project (A) ⚠ jakarta Maven dependencies
-- [ ] 115 FAQ: How to add Search features to the App? (A)
-- [ ] 116 FAQ: How to prevent empty fields in the Student Tracker (A)
+- [x] 107 FAQ - Deploying To Tomcat using WAR files (A) ⚠ Tomcat 11 `webapps` folder
+- [x] 108 FAQ: How to Import Eclipse Projects (A) ⚠ instructor's projects are javax; read only
+- [x] 109 Resolve Issue: Clicking Refresh/Reload button results in adding same student (A)
+- [x] 110 FAQ: How to use Bootstrap with JSP (A)
+- [x] 111 How to Secure your Web Application - Security (A)
+- [x] 112 FAQ: Sensitive Data in the URL? Maybe use POST instead?? (A)
+- [x] 113 FAQ: How to use Maven with JSP-Servlet Projects (A) ⚠ jakarta Maven dependencies
+- [x] 114 FAQ: How to use Maven with Student Tracker Project (A) ⚠ jakarta Maven dependencies
+- [x] 115 FAQ: How to add Search features to the App? (A)
+- [x] 116 FAQ: How to prevent empty fields in the Student Tracker (A)
 
 ## S18 Bonus
-- [ ] 117 Bonus (A)
+- [x] 117 Bonus (A)
